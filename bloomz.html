@@ -520,7 +520,8 @@ footer p {
 <!-- HEADER -->
 
 <header>
-    <div class="logo">🌸 BLOOMZ FLOWERS</div>
+  
+    <div class="logo"><img src="logo.jpg"    alt="logo" width="40" height="35"  > BLOOMZ FLOWERS</div>
 
     <nav>
         <a href="#home">Home</a>
@@ -537,11 +538,12 @@ footer p {
     <!-- BACKGROUND IMAGE BEHIND HEADING -->
 
     <div class="flower-heading">
-        <h1>Our Beautiful Flowers 🌸</h1>
+        
     </div>
 
     <p class="section-description">
-        Choose your favourite flowers and build your own beautiful bouquet.
+       <center><b>Choose your favourite flowers and build your own beautiful bouquet.</b></center>
+
     </p>
 
     <div class="flower-grid" id="flowerGrid"></div>
@@ -668,28 +670,28 @@ const flowers = [
     {
         id: 1,
         name: "Red Rose",
-        price: 200,
+        price: 220,
         emoji: "🌹",
         image: "red rose.jpg"
     },
     {
         id: 2,
         name: "hydranvea",
-        price: 85,
+        price: 90,
         emoji: "🌹",
         image: "hydranvea.jpg"
     },
     {
         id: 3,
         name: "white rose",
-        price: 200,
+        price: 220,
         emoji: "🌷",
         image: "white rose.jpg"
     },
     {
         id: 4,
         name: "mecrm deisy (stems)",
-        price: 130,
+        price: 80,
         emoji: "🌻",
         image: "mecrm deisy.jpg"
     },
@@ -703,16 +705,16 @@ const flowers = [
     {
         id: 6,
         name: "white kapuru",
-        price: 70,
+        price: 220,
         emoji: "🌷",
-        image: "white kapuru.jpg"
+        image: "white kapuru.JPG"
     },
     {
         id: 7,
         name: "rose kapuru",
-        price: 70,
+        price: 220,
         emoji: "🌷",
-        image: "rose kapuru.jpg"
+        image: "Rose kapuru.JPG"
     },
     {
         id: 8,
@@ -724,7 +726,7 @@ const flowers = [
     {
         id: 9,
         name: "super deisy (stems)",
-        price:170,
+        price:80,
         emoji: "🌷",
         image: "super deisy.jpg"
     },
@@ -738,9 +740,31 @@ const flowers = [
      {
         id: 11,
         name: "bouquet no.2",
-        price:1700,
+        price:2650,
         emoji: "🌷",
         image: "bouquet no.2.jpg"
+    },
+    {
+        id:12,
+        name: "bouquet no.3",
+        price:2600,
+        emoji: "🌷",
+        image: "bouquet no.3.jpeg"
+    },
+
+ {
+        id:13,
+        name: "bouquet no.4",
+        price:2050,
+        emoji: "🌷",
+        image: "bouquet no.4.jpeg"
+    },
+     {
+        id:14,
+        name: "bouquet no.5",
+        price:3350,
+        emoji: "🌷",
+        image: "bouquet no.5.jpeg"
     },
 
     
@@ -921,7 +945,7 @@ document.getElementById("orderForm").addEventListener("submit", function(event) 
         "Delivery Date: " + date + "\n\n" +
         "💐 *BOUQUET DETAILS*\n" +
         orderDetails + "\n" +
-        "💰 *TOTAL: Rs. " +
+        "💰 *TOTAL:Rs150 +  Rs. " +   
         total.toLocaleString("en-US") + "*\n\n" +
         "💌 *Special Message:*\n" +
         (message || "No special message") + "\n\n" +
